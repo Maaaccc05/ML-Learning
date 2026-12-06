@@ -10,7 +10,7 @@
 import cv2
 import numpy as np
 
-img = cv2.imread("OpenCV/Phase-7-Contours and Shape Detection/circle.png")
+img = cv2.imread("OpenCV/Phase-7-Contours and Shape Detection/triangle.png")
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 _, thresh = cv2.threshold(gray, 125, 255, cv2.THRESH_BINARY)
 
