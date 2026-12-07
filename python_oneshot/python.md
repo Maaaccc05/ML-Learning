@@ -13,3 +13,8 @@
 # Space Complexity
 
     The extra space used to solve the problem.
+
+# Reverse The Number/Count The number
+
+    Loop Based Approach
+    Remainer Approach
