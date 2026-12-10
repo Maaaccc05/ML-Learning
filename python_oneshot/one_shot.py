@@ -146,14 +146,14 @@
 #     print(marks[i])
 #     i = i + 1
 
-# students = ["Mac", "Sak", "Kam", "Bo", "Janhvee"]
+# students = ["Mac", "Sak", "Kam", "Bo", "Ok"]
 
 # for student in students:
 #     if student == "Kam":
 #         continue
 #     print(student)
 
-#---TUples---
+#---Tuples---
 
 # marks = (1,2,3)
 # print(marks(type))
@@ -187,3 +187,38 @@
 #     print(a + b)
 
 # printSum(1 , 2)
+
+""" Palidrome Number """
+
+'''n = int(1221)
+num = n
+result = 0
+
+while num > 0:
+    ld = num % 10
+    result = (result * 10) + ld
+    num = num // 10
+
+if n == result:
+    print("The number is Palindrome")
+else:
+    print("The number is not Palindrome")'''
+
+""" Armstrong Number """
+
+'''n = int(153)
+num = n
+total = 0
+
+nod = len(str(n))
+
+while num > 0:
+    ld = num % 10
+    total = total + (ld ** nod)
+    num = num // 10
+
+if total == n:
+    print("The Number is Armstrong")
+
+else:
+    print("The Number is not Armstrong Number")'''
