@@ -1,0 +1,69 @@
+""" Palidrome Number """
+
+'''n = int(1221)
+num = n
+result = 0
+
+while num > 0:
+    ld = num % 10
+    result = (result * 10) + ld
+    num = num // 10
+
+if n == result:
+    print("The number is Palindrome")
+else:
+    print("The number is not Palindrome")'''
+
+""" Armstrong Number """
+
+'''n = int(153)
+num = n
+total = 0
+
+nod = len(str(n))
+
+while num > 0:
+    ld = num % 10
+    total = total + (ld ** nod)
+    num = num // 10
+
+if total == n:
+    print("The Number is Armstrong")
+
+else:
+    print("The Number is not Armstrong Number")'''
+
+"""Multiplication"""
+'''num = int(input("enter your number"))
+
+for i in range(1, 11):
+  print(f"{num} * {i} =",num * i)'''
+
+"""To print odd and even numbers"""
+'''for i in range(1 , 101):
+    if i % 2 == 0:
+        print(i ,"is Even")
+    else:
+        print(i ,"is odd")'''
+
+
+""" Sum of even numbers """
+
+'''total = 0
+for i in range(1, 101):
+    if i % 2 == 0:
+        total = total + i
+
+print("The sum of even numbers from 1 to 100 is:", total)'''
+
+""" Find the largest number """
+
+numbers = [14, 7, 92, 3, 58, 41]
+max_num = 0
+
+for n in numbers:
+
+    if n > max_num:
+        max_num = n
+
+print(max_num)
