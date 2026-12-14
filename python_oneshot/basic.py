@@ -58,12 +58,24 @@ print("The sum of even numbers from 1 to 100 is:", total)'''
 
 """ Find the largest number """
 
-numbers = [14, 7, 92, 3, 58, 41]
-max_num = 0
+'''numbers = [14, 7, 92, 3, 58, 41]
+max_num = numbers[0] # Works For negative Numbers also you can keep max_num = 0 but it's for positive numbers
 
 for n in numbers:
 
     if n > max_num:
         max_num = n
 
-print(max_num)
+print(max_num)'''
+
+""" Count the vowels """
+
+sentence = (input("Enter Sentence: "))
+
+vowels = 0
+
+for ch in sentence:
+    if ch in "aeiou":
+        vowels = vowels + 1
+
+print(vowels)
