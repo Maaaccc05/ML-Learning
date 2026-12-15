@@ -70,7 +70,7 @@ print(max_num)'''
 
 """ Count the vowels """
 
-sentence = (input("Enter Sentence: "))
+'''sentence = (input("Enter Sentence: ")).lower()
 
 vowels = 0
 
@@ -78,4 +78,29 @@ for ch in sentence:
     if ch in "aeiou":
         vowels = vowels + 1
 
-print(vowels)
+print(vowels)'''
+
+'''def count_vowels(text):
+
+    vowels = 0
+
+    for ch in text.lower():
+        if ch in "aeiou":
+            vowels = vowels + 1
+
+    return vowels
+
+print(count_vowels("Hello World"))  
+print(count_vowels("HELLO"))        
+print(count_vowels("rhythm"))'''
+
+""" A function with a decision in it """
+def is_palindrome(word):
+    lower_word = word.lower()
+    reversed_word = lower_word[::-1]
+
+    return lower_word == reversed_word
+
+print(is_palindrome("Level"))
+print(is_palindrome("Hello"))
+print(is_palindrome("madam"))
