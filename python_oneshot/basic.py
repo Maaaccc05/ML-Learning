@@ -95,7 +95,7 @@ print(count_vowels("HELLO"))
 print(count_vowels("rhythm"))'''
 
 """ A function with a decision in it """
-def is_palindrome(word):
+'''def is_palindrome(word):
     lower_word = word.lower()
     reversed_word = lower_word[::-1]
 
@@ -103,4 +103,28 @@ def is_palindrome(word):
 
 print(is_palindrome("Level"))
 print(is_palindrome("Hello"))
-print(is_palindrome("madam"))
+print(is_palindrome("madam"))'''
+
+""" Average of a list """
+
+def average(numbers):
+
+    total = 0
+
+    for i in numbers:
+        if i == 0:
+            print("Cannot divide by 0 number ")
+        else:
+            total = total + i
+    
+    mean = total/len(numbers)
+        
+    return mean
+
+        
+
+
+# print(average([10, 20, 30]))        # 20.0
+# print(average([4, 8, 6, 2]))        # 5.0
+# print(average([-5, 5]))             # 0.0
+print(average([]))
