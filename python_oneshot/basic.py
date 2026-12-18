@@ -105,26 +105,53 @@ print(is_palindrome("Level"))
 print(is_palindrome("Hello"))
 print(is_palindrome("madam"))'''
 
+# Another Version
+'''def is_palindrome(word):
+
+    word = word.lower()
+    reversed_word = word[::-1]
+
+    if word == reversed_word:
+        return True
+    else:
+        return False
+
+print(is_palindrome("madam"))   # True
+print(is_palindrome("hello"))   # False
+print(is_palindrome("Level"))   # True'''
+
 """ Average of a list """
 
-def average(numbers):
+'''def average(numbers):
 
     total = 0
 
     for i in numbers:
-        if i == 0:
-            print("Cannot divide by 0 number ")
-        else:
-            total = total + i
+        total = total + i
     
+    if len(numbers) == 0:
+        return 0
     mean = total/len(numbers)
         
     return mean
 
-        
+print(average([10, 20, 30]))       
+print(average([4, 8, 6, 2]))       
+print(average([-5, 5]))             
+print(average([]))'''
 
+""" Word counter """
 
-# print(average([10, 20, 30]))        # 20.0
-# print(average([4, 8, 6, 2]))        # 5.0
-# print(average([-5, 5]))             # 0.0
-print(average([]))
+def count_words(sentence):
+
+    split_sentence = sentence.split()
+    word = 0
+
+    for i in split_sentence:
+        word = word + 1
+
+    return word
+
+print(count_words("the cat sat on the mat"))   # 6
+print(count_words("hello"))                    # 1
+print(count_words(""))                         # 0
