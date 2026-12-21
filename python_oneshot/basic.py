@@ -142,7 +142,7 @@ print(average([]))'''
 
 """ Word counter """
 
-def count_words(sentence):
+'''def count_words(sentence):
 
     split_sentence = sentence.split()
     word = 0
@@ -154,4 +154,21 @@ def count_words(sentence):
 
 print(count_words("the cat sat on the mat"))   # 6
 print(count_words("hello"))                    # 1
-print(count_words(""))                         # 0
+print(count_words(""))                         # 0'''
+
+
+""" get_evens(numbers) returns a new list with only the even numbers """
+
+def get_evens(numbers):
+
+    result = []
+
+    for i in numbers:
+        if i % 2 == 0:
+            result.append(i)
+
+    return result
+
+print(get_evens([1, 2, 3, 4, 5, 6]))   # [2, 4, 6]
+print(get_evens([7, 9, 11]))           # []
+print(get_evens([]))                   # []
