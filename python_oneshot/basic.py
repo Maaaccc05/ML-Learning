@@ -159,7 +159,7 @@ print(count_words(""))                         # 0'''
 
 """ get_evens(numbers) returns a new list with only the even numbers """
 
-def get_evens(numbers):
+'''def get_evens(numbers):
 
     result = []
 
@@ -171,4 +171,20 @@ def get_evens(numbers):
 
 print(get_evens([1, 2, 3, 4, 5, 6]))   # [2, 4, 6]
 print(get_evens([7, 9, 11]))           # []
-print(get_evens([]))                   # []
+print(get_evens([]))                   # []'''
+
+""" Filter with a second parameter """
+
+def long_words(words, min_length):
+    updated = []
+    for word in words:
+        length = len(word)
+        if length >= min_length:
+            updated.append(word)
+
+    return updated
+
+            
+print(long_words(["cat", "elephant", "dog", "giraffe"], 5))   # ['elephant', 'giraffe']
+print(long_words(["a", "to", "it"], 3))                       # []
+print(long_words([], 4))                                      # []
