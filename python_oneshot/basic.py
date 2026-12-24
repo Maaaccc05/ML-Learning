@@ -190,11 +190,14 @@ print(long_words(["a", "to", "it"], 3))                       # []
 print(long_words([], 4))                                      # []'''
 
 """ Dictionary"""
-from collections import Counter
 def count_letters(text):
-
+    result = {}
     for letter in text:
-        return dict(Counter(text))
+        if letter in result:
+            result[letter] = result[letter] + 1
+        else:
+            result[letter] = 1
+    return result
 
 
 print(count_letters("hello"))   # {'h': 1, 'e': 1, 'l': 2, 'o': 1}
