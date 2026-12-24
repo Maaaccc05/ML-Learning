@@ -194,7 +194,7 @@ from collections import Counter
 def count_letters(text):
 
     for letter in text:
-        return dict(Counter(letter))
+        return dict(Counter(text))
 
 
 print(count_letters("hello"))   # {'h': 1, 'e': 1, 'l': 2, 'o': 1}
