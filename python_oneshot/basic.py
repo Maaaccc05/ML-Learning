@@ -175,11 +175,11 @@ print(get_evens([]))                   # []'''
 
 """ Filter with a second parameter """
 
-def long_words(words, min_length):
+'''def long_words(words, min_length):
     updated = []
     for word in words:
-        length = len(word)
-        if length >= min_length:
+        # length = len(word)
+        if len(word) >= min_length:
             updated.append(word)
 
     return updated
@@ -187,4 +187,16 @@ def long_words(words, min_length):
             
 print(long_words(["cat", "elephant", "dog", "giraffe"], 5))   # ['elephant', 'giraffe']
 print(long_words(["a", "to", "it"], 3))                       # []
-print(long_words([], 4))                                      # []
+print(long_words([], 4))                                      # []'''
+
+""" Dictionary"""
+from collections import Counter
+def count_letters(text):
+
+    for letter in text:
+        return dict(Counter(letter))
+
+
+print(count_letters("hello"))   # {'h': 1, 'e': 1, 'l': 2, 'o': 1}
+print(count_letters("aab"))     # {'a': 2, 'b': 1}
+print(count_letters(""))        # {}
