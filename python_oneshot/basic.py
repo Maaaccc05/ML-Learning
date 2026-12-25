@@ -190,7 +190,7 @@ print(long_words(["a", "to", "it"], 3))                       # []
 print(long_words([], 4))                                      # []'''
 
 """ Dictionary"""
-def count_letters(text):
+'''def count_letters(text):
     result = {}
     for letter in text:
         if letter in result:
@@ -202,4 +202,21 @@ def count_letters(text):
 
 print(count_letters("hello"))   # {'h': 1, 'e': 1, 'l': 2, 'o': 1}
 print(count_letters("aab"))     # {'a': 2, 'b': 1}
-print(count_letters(""))        # {}
+print(count_letters(""))        # {}'''
+
+""" Word frequency """
+def word_frequency(sentence):
+    result = {}
+    split_word = sentence.split()
+
+    for word in split_word:
+        if word in result:
+            result[word] = result[word] + 1
+        else:
+            result[word] = 1
+
+    return result
+
+print(word_frequency("the cat and the dog"))   # {'the': 2, 'cat': 1, 'and': 1, 'dog': 1}
+print(word_frequency("hi hi hi"))               # {'hi': 3}
+print(word_frequency(""))                       # {}
