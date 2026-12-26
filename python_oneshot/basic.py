@@ -33,13 +33,13 @@ if total == n:
 else:
     print("The Number is not Armstrong Number")'''
 
-"""Multiplication"""
+""" Multiplication """
 '''num = int(input("enter your number"))
 
 for i in range(1, 11):
   print(f"{num} * {i} =",num * i)'''
 
-"""To print odd and even numbers"""
+""" To print odd and even numbers """
 '''for i in range(1 , 101):
     if i % 2 == 0:
         print(i ,"is Even")
@@ -205,7 +205,7 @@ print(count_letters("aab"))     # {'a': 2, 'b': 1}
 print(count_letters(""))        # {}'''
 
 """ Word frequency """
-def word_frequency(sentence):
+'''def word_frequency(sentence):
     result = {}
     split_word = sentence.split()
 
@@ -219,4 +219,24 @@ def word_frequency(sentence):
 
 print(word_frequency("the cat and the dog"))   # {'the': 2, 'cat': 1, 'and': 1, 'dog': 1}
 print(word_frequency("hi hi hi"))               # {'hi': 3}
-print(word_frequency(""))                       # {}
+print(word_frequency(""))                       # {}'''
+
+""" Most common word """
+def most_common_word(sentence):
+    result = {}
+    split_word = sentence.split()
+
+    for word in split_word:
+        if word in result:
+            result[word] = result[word] + 1
+        else:
+            result[word] = 1
+        
+
+    return result
+
+
+
+print(most_common_word("the cat and the dog"))   # the
+print(most_common_word("hi hi hi bye"))          # hi
+print(most_common_word("one"))                   # one
