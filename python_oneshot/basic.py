@@ -231,12 +231,20 @@ def most_common_word(sentence):
             result[word] = result[word] + 1
         else:
             result[word] = 1
-        
 
-    return result
+    best_count = 0
+    best_word = ""
+    for word in result:  
+        if result[word] > best_count:
+            best_word = word
+            best_count = result[word]
+        
+    return best_word
 
 
 
 print(most_common_word("the cat and the dog"))   # the
 print(most_common_word("hi hi hi bye"))          # hi
 print(most_common_word("one"))                   # one
+print(most_common_word("a b b"))   # should be b
+print(most_common_word("apple apple zebra"))   # should be apple
