@@ -273,3 +273,17 @@ print(remove_duplicates([]))                      # []'''
 # assert remove_duplicates([]) == []
 # print("all tests passed")
 
+# Combining functions
+def count_above_average(numbers):
+    def average(numbers):
+
+        total = 0
+
+        for i in numbers:
+            total = total + i
+    
+        if len(numbers) == 0:
+            return 0
+        mean = total/len(numbers)
+        
+        return mean
